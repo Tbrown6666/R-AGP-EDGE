@@ -1,0 +1,17 @@
+NAME : eil10_grp1
+COMMENT : Extracted from eil76; original node ids: 5, 37, 20, 70, 60, 71, 36, 47, 21, 69
+TYPE : TSP
+DIMENSION : 10
+EDGE_WEIGHT_TYPE : EUC_2D
+NODE_COORD_SECTION
+1 55 20
+2 60 15
+3 66 14
+4 66 8
+5 64 4
+6 59 5
+7 54 10
+8 50 15
+9 44 13
+10 50 4
+EOF

@@ -1,0 +1,18 @@
+# Python packages needed to run the code in main_code/ (tested with Python 3.12).
+# The modified tytan library is bundled in tytan/ and must NOT be installed separately.
+#
+# Install:  pip install -r requirements.txt
+# For a specific CUDA or CPU-only build of PyTorch, install torch first by following
+# https://pytorch.org/get-started/locally/ and then run the command above.
+
+numpy==2.5.4
+torch==2.7.1
+scipy==1.16.3
+networkx==3.5
+matplotlib==3.10.9
+
+# used by the bundled tytan
+sympy==1.14.0
+symengine==0.14.1
+pandas==3.0.2
+requests==2.32.4
